@@ -1,0 +1,16 @@
+Customer_ID,Name,Age,Gender,Purchase_Amount,Date
+1,John,25,Male,200,15-01-2023
+2,Alice,,Female,150,15-02-2023
+3,Bob,30,Male,,10-03-2023
+4,Eve,22,Female,300,12-04-2023
+5,John,25,Male,200,15-01-2023
+6,Charlie,,Male,180,20-05-2023
+7,Diana,28,Female,,25-06-2023
+8,Sam,35,Male,400,07-07-2023
+9,Rita,29,Female,250,15-08-2023
+10,Tom,,Male,100,10-09-2023
+11,Anu,27,Female,220,05-10-2023
+12,Raj,31,Male,,11-11-2023
+13,Kiran,,Male,300,12-12-2023
+14,Priya,26,Female,,20-12-2023
+15,Amit,40,Male,500,10-01-2024
